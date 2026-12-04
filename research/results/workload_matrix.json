@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "workloads": {
+    "concurrent": {
+      "passed": true,
+      "workers": 8
+    },
+    "file_processing": {
+      "files": 3,
+      "hits": 3,
+      "passed": true
+    },
+    "model_kv": {
+      "accesses": 32,
+      "hits": 32,
+      "passed": true
+    },
+    "pressure_recovery": {
+      "allocation_failures": 0,
+      "passed": true,
+      "refusals": 1
+    },
+    "synthetic": {
+      "hits": 8,
+      "items": 8,
+      "passed": true
+    }
+  }
+}

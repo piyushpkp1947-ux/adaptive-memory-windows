@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+runtime/
+research/results/*
+!research/results/summary.json
+!research/results/metadata.json
+!research/results/paging_validation.json
+!research/results/preflight.json
+!research/results/workload_matrix.json

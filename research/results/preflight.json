@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "reserve_bytes": 2000000000,
+  "required_bytes": 2100000000,
+  "readings": [
+    3454914560,
+    3441057792,
+    3441520640,
+    3441676288,
+    3441881088
+  ],
+  "min_available_physical": 3441057792,
+  "deficit_bytes": 0,
+  "reason": "stable_headroom"
+}

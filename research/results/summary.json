@@ -1,0 +1,260 @@
+{
+  "arms": {
+    "adaptive": {
+      "allocation_failures": 0,
+      "deferral_rate": 0.0,
+      "deferred_repetitions": 0,
+      "hit_rate_mean": 1.0,
+      "min_physical_headroom_bytes": 3185631232,
+      "p95_latency_ms_ci95_normal": {
+        "high": 0.6111665308674163,
+        "low": 0.5046968025791008,
+        "mean": 0.5579316667232586
+      },
+      "p95_latency_ms_max": 1.0732000000643893,
+      "p95_latency_ms_mean": 0.5579316667232586,
+      "p95_latency_ms_stdev": 0.21038545129381367,
+      "peak_cold_payload_bytes_max": 0,
+      "peak_hot_payload_bytes_max": 33554432,
+      "peak_warm_payload_bytes_max": 0,
+      "refusals": 0,
+      "repetitions": 60,
+      "sampled_min_available_physical_bytes": 3185524736,
+      "sampled_peak_process_working_set_bytes": 63373312,
+      "throughput_measurements": 60,
+      "throughput_ops_per_second_mean": 2420.0790667884285,
+      "utilization_ci95_normal": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0
+      },
+      "utilization_mean": 1.0,
+      "utilization_min": 1.0,
+      "utilization_stdev": 0.0
+    },
+    "compressed_static": {
+      "allocation_failures": 0,
+      "deferral_rate": 0.0,
+      "deferred_repetitions": 0,
+      "hit_rate_mean": 0.12180989583333333,
+      "min_physical_headroom_bytes": 3177656320,
+      "p95_latency_ms_ci95_normal": {
+        "high": 2.0991164577944734,
+        "low": 1.7870835421481455,
+        "mean": 1.9430999999713094
+      },
+      "p95_latency_ms_max": 2.8303999997660867,
+      "p95_latency_ms_mean": 1.9430999999713094,
+      "p95_latency_ms_stdev": 0.6165807580442721,
+      "peak_cold_payload_bytes_max": 0,
+      "peak_hot_payload_bytes_max": 0,
+      "peak_warm_payload_bytes_max": 4194304,
+      "refusals": 0,
+      "repetitions": 60,
+      "sampled_min_available_physical_bytes": 3178381312,
+      "sampled_peak_process_working_set_bytes": 64405504,
+      "throughput_measurements": 60,
+      "throughput_ops_per_second_mean": 769.9544359604872,
+      "utilization_ci95_normal": {
+        "high": 0.125,
+        "low": 0.125,
+        "mean": 0.125
+      },
+      "utilization_mean": 0.125,
+      "utilization_min": 0.125,
+      "utilization_stdev": 0.0
+    },
+    "default": {
+      "allocation_failures": 0,
+      "deferral_rate": 0.0,
+      "deferred_repetitions": 0,
+      "hit_rate_mean": 0.0,
+      "min_physical_headroom_bytes": 3175534592,
+      "p95_latency_ms_ci95_normal": {
+        "high": 0.631636754830381,
+        "low": 0.5279799116275453,
+        "mean": 0.5798083332289631
+      },
+      "p95_latency_ms_max": 0.9402000005138689,
+      "p95_latency_ms_mean": 0.5798083332289631,
+      "p95_latency_ms_stdev": 0.20482715685970182,
+      "peak_cold_payload_bytes_max": 0,
+      "peak_hot_payload_bytes_max": 0,
+      "peak_warm_payload_bytes_max": 0,
+      "refusals": 0,
+      "repetitions": 60,
+      "sampled_min_available_physical_bytes": 3186401280,
+      "sampled_peak_process_working_set_bytes": 63963136,
+      "throughput_measurements": 60,
+      "throughput_ops_per_second_mean": 2459.8321779216567,
+      "utilization_ci95_normal": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "utilization_mean": 0.0,
+      "utilization_min": 0.0,
+      "utilization_stdev": 0.0
+    },
+    "disk_static": {
+      "allocation_failures": 0,
+      "deferral_rate": 0.0,
+      "deferred_repetitions": 0,
+      "hit_rate_mean": 0.12395833333333334,
+      "min_physical_headroom_bytes": 3187007488,
+      "p95_latency_ms_ci95_normal": {
+        "high": 4.468188243366783,
+        "low": 3.7670684234334373,
+        "mean": 4.11762833340011
+      },
+      "p95_latency_ms_max": 11.01950000065699,
+      "p95_latency_ms_mean": 4.11762833340011,
+      "p95_latency_ms_stdev": 1.3854211154580574,
+      "peak_cold_payload_bytes_max": 4194304,
+      "peak_hot_payload_bytes_max": 0,
+      "peak_warm_payload_bytes_max": 0,
+      "refusals": 0,
+      "repetitions": 60,
+      "sampled_min_available_physical_bytes": 3184185344,
+      "sampled_peak_process_working_set_bytes": 64483328,
+      "throughput_measurements": 60,
+      "throughput_ops_per_second_mean": 363.6853708123061,
+      "utilization_ci95_normal": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "utilization_mean": 0.0,
+      "utilization_min": 0.0,
+      "utilization_stdev": 0.0
+    },
+    "static": {
+      "allocation_failures": 0,
+      "deferral_rate": 0.0,
+      "deferred_repetitions": 0,
+      "hit_rate_mean": 0.12180989583333333,
+      "min_physical_headroom_bytes": 3173810176,
+      "p95_latency_ms_ci95_normal": {
+        "high": 0.6739105632953554,
+        "low": 0.5607261034817228,
+        "mean": 0.617318333388539
+      },
+      "p95_latency_ms_max": 1.3100000005579204,
+      "p95_latency_ms_mean": 0.617318333388539,
+      "p95_latency_ms_stdev": 0.22365384076922554,
+      "peak_cold_payload_bytes_max": 0,
+      "peak_hot_payload_bytes_max": 4194304,
+      "peak_warm_payload_bytes_max": 0,
+      "refusals": 0,
+      "repetitions": 60,
+      "sampled_min_available_physical_bytes": 3172958208,
+      "sampled_peak_process_working_set_bytes": 63373312,
+      "throughput_measurements": 60,
+      "throughput_ops_per_second_mean": 2422.0686510533037,
+      "utilization_ci95_normal": {
+        "high": 0.125,
+        "low": 0.125,
+        "mean": 0.125
+      },
+      "utilization_mean": 0.125,
+      "utilization_min": 0.125,
+      "utilization_stdev": 0.0
+    }
+  },
+  "baseline_reference": {
+    "allocation_failures": 0,
+    "deferral_rate": 0.0,
+    "deferred_repetitions": 0,
+    "hit_rate_mean": 0.12180989583333333,
+    "min_physical_headroom_bytes": 3173810176,
+    "p95_latency_ms_ci95_normal": {
+      "high": 0.6739105632953554,
+      "low": 0.5607261034817228,
+      "mean": 0.617318333388539
+    },
+    "p95_latency_ms_max": 1.3100000005579204,
+    "p95_latency_ms_mean": 0.617318333388539,
+    "p95_latency_ms_stdev": 0.22365384076922554,
+    "peak_cold_payload_bytes_max": 0,
+    "peak_hot_payload_bytes_max": 4194304,
+    "peak_warm_payload_bytes_max": 0,
+    "refusals": 0,
+    "repetitions": 60,
+    "sampled_min_available_physical_bytes": 3172958208,
+    "sampled_peak_process_working_set_bytes": 63373312,
+    "throughput_measurements": 60,
+    "throughput_ops_per_second_mean": 2422.0686510533037,
+    "utilization_ci95_normal": {
+      "high": 0.125,
+      "low": 0.125,
+      "mean": 0.125
+    },
+    "utilization_mean": 0.125,
+    "utilization_min": 0.125,
+    "utilization_stdev": 0.0
+  },
+  "best_static_by_p95": {
+    "allocation_failures": 0,
+    "deferral_rate": 0.0,
+    "deferred_repetitions": 0,
+    "hit_rate_mean": 0.0,
+    "min_physical_headroom_bytes": 3175534592,
+    "p95_latency_ms_ci95_normal": {
+      "high": 0.631636754830381,
+      "low": 0.5279799116275453,
+      "mean": 0.5798083332289631
+    },
+    "p95_latency_ms_max": 0.9402000005138689,
+    "p95_latency_ms_mean": 0.5798083332289631,
+    "p95_latency_ms_stdev": 0.20482715685970182,
+    "peak_cold_payload_bytes_max": 0,
+    "peak_hot_payload_bytes_max": 0,
+    "peak_warm_payload_bytes_max": 0,
+    "refusals": 0,
+    "repetitions": 60,
+    "sampled_min_available_physical_bytes": 3186401280,
+    "sampled_peak_process_working_set_bytes": 63963136,
+    "throughput_measurements": 60,
+    "throughput_ops_per_second_mean": 2459.8321779216567,
+    "utilization_ci95_normal": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0
+    },
+    "utilization_mean": 0.0,
+    "utilization_min": 0.0,
+    "utilization_stdev": 0.0
+  },
+  "claim_status": "pass",
+  "gates": {
+    "complete_adaptive_repetitions": true,
+    "in_run_telemetry_available": true,
+    "matched_repetitions_at_least_30": true,
+    "p95_degradation_below_5_percent": true,
+    "paging_counters_available": true,
+    "paired_confidence_intervals_available": true,
+    "throughput_degradation_below_5_percent": true,
+    "throughput_measurements_available": true,
+    "utilization_gain_at_least_10_points": true,
+    "zero_allocation_failures": true
+  },
+  "native_paging_validated": true,
+  "paired": {
+    "p95_latency_ms_delta_ci95_normal": {
+      "high": -0.0015312819868214186,
+      "low": -0.11724205134373969,
+      "mean": -0.05938666666528055
+    },
+    "repetitions": 60,
+    "throughput_delta_ci95_normal": {
+      "high": 102.64252057471445,
+      "low": -106.62168910446549,
+      "mean": -1.9895842648755244
+    },
+    "utilization_delta_ci95_normal": {
+      "high": 0.875,
+      "low": 0.875,
+      "mean": 0.875
+    }
+  }
+}
